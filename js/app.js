@@ -65,3 +65,10 @@ function limparForm() {
     endereco.value = "";
     pagamento.value = "";
 }
+
+// Tenha um elemento HTML na página (por exemplo, um parágrafo) e utilize JavaScript para modificar seu conteúdo usando a propriedade textContent.
+
+function agradecimento() {
+    const titulo = document.querySelector('.titulo');
+    titulo.textContent = "OBRIGADO";
+}
