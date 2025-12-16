@@ -12,8 +12,14 @@ function adicionar() {
     let quantidade = document.getElementById('quantidade').value;
 
 //calcular o preço, o nosso subtotal 
-
-    let preco = quantidade * valorUnitario;  
+    // Adicione validações no código para garantir que o usuário só consiga adicionar produtos ao carrinho se tiver selecionado um produto válido e inserido uma quantidade válida. Se a entrada não for válida, exiba uma mensagem de erro apropriada.
+        if (quantidade === '' || isNaN(Number(quantidade)) || Number(quantidade) === 0) {
+            alert('O campo quantidade não pode ser igual a zero ou vazio');
+            return
+        }
+        
+    let preco = quantidade * valorUnitario;
+  
 
 //adicionar no carrinho 
     
@@ -35,4 +41,27 @@ function limpar() {
     carrinho.innerHTML =' ';
     valorTotal = 0;
     total.innerHTML = `R$${valorTotal}`;
+}
+
+// Crie um formulário simples com campos de entrada e utilize JavaScript para recuperar os valores digitados nos campos usando a propriedade value. Exiba os valores no console e na tela.
+
+let formulario = document.getElementById('cadstro__cliente');
+
+formulario.addEventListener('submit', function(event) {
+    event.preventDefault(); // Impede a página de recarregar
+
+    let nome = document.getElementById('nome').value;
+    let endereco = document.getElementById('endereco').value;
+    let pagamento = document.getElementById('pagamento').value;
+
+    console.log(`Pedido para: ${nome}`);
+    console.log(`Endereço: ${endereco}`);
+    console.log(`Pagamento via: ${pagamento}`);
+    limparForm()
+});
+
+function limparForm() {
+    nome.value = "";
+    endereco.value = "";
+    pagamento.value = "";
 }

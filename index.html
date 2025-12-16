@@ -66,6 +66,39 @@
       <p class="carrinho__total">
         Total: <span class="texto-azul" id="valor-total">R$1400</span>
       </p>
+
+      <!-- Crie um formulário simples com campos de entrada e utilize JavaScript para recuperar os valores digitados nos campos usando a propriedade value. Exiba os valores no console e na tela. -->
+
+      <section  class="carrinho__produtos">
+        <form action="#" id="cadstro__cliente" method="post">
+          <!-- campo para nome -->
+          <div class="campo">
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" placeholder="Nome completo" required>
+          </div>
+
+          <!-- Campo para Endereço -->
+          <div class="campo-grupo">
+            <label for="endereco">Endereço:</label>
+            <input type="text" id="endereco" name="endereco" placeholder="Rua, número, bairro e UF" required>
+          </div>
+
+          <!-- Campo: Forma de Pagamento -->
+          <div class="campo-grupo">
+            <label for="pagamento">Forma de Pagamento:</label>
+            <select id="pagamento" name="pagamento" required>
+              <option value="" disabled selected>Selecione uma opção</option>
+              <option value="cartao_credito">Cartão de Crédito</option>
+              <option value="pix">PIX</option>
+              <option value="boleto">Boleto Bancário</option>
+              <option value="dinheiro">Dinheiro</option>
+            </select>
+          </div>
+          <!-- Botão para Enviar -->
+          <button type="submit" class="botao-form botao-adicionar">Comprar</button>
+        </form>
+      </section>
+
     </section>
   </main>
 
