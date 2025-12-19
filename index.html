@@ -95,16 +95,28 @@
               <option value="dinheiro">Dinheiro</option>
             </select>
           </div>
-          <!-- Botão para Enviar -->
-          <button type="submit" class="botao-form botao-adicionar" onclick="agradecimento()">Comprar</button>
-          
-        </form>
-       
-      </section>
+          <div class="campo-grupo">
+            <label for="Frete">Frete:</label>
+            <select id="frete" name="frete" required>
+              <option value="" disabled selected>Selecione uma opção</option>
+              <option value="20">correios - R$20</option>
+              <option value="18">Ze Entregas - R$18</option>
+              <option value="25">Sedex - R$25</option>
+              <option value="00">Buscar na loja - R$00</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="desconto">Desconto em porcentagem</label>
+            <input type="text" id="desconto" name="desconto" placeholder="desconto" required>
+          </div>
 
+          <!-- Botão para Enviar -->
+          <button type="submit" class="botao-form botao-adicionar" onclick="agradecimento(); finalizacao()">Comprar</button>
+          
+        </form>       
+      </section>
     </section>
   </main>
-
   <script src="js/app.js"></script>
 </body>
 

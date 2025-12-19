@@ -72,3 +72,18 @@ function agradecimento() {
     const titulo = document.querySelector('.titulo');
     titulo.textContent = "OBRIGADO";
 }
+
+// Faça a soma de duas variáveis numéricas e apresente no console com uma mensagem amigável em Template String.
+
+function finalizacao() {
+    //valorProduto - (valorProduto * fatorDesconto)
+    let frete = parseFloat(document.getElementById('frete').value);
+    let desconto = parseFloat(document.getElementById('desconto').value);
+    let descontoPorcentagem = parseFloat(desconto / 100);
+
+
+    console.log(`Ola ${nome.value} seu pedido é de R$${valorTotal}
+        com o frete de R$${frete} 
+        e o desconto de ${desconto}% 
+        fica ${(valorTotal+frete)-((valorTotal+frete)*descontoPorcentagem)}`);
+}
