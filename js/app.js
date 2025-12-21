@@ -64,6 +64,9 @@ function limparForm() {
     nome.value = "";
     endereco.value = "";
     pagamento.value = "";
+    frete.value = "";
+    desconto.value = "";
+    document.getElementById('sobre_voce').value = '';
 }
 
 // Tenha um elemento HTML na página (por exemplo, um parágrafo) e utilize JavaScript para modificar seu conteúdo usando a propriedade textContent.
@@ -87,3 +90,18 @@ function finalizacao() {
         e o desconto de ${desconto}% 
         fica ${(valorTotal+frete)-((valorTotal+frete)*descontoPorcentagem)}`);
 }
+
+// Receba, no mínimo, duas sentenças como uma string e utilize split() para quebrá-la em frases menores com base em um ponto e vírgula como delimitador.
+
+function separadorDeTexto() {
+    let sobreVoce = document.getElementById('sobre_voce').value;
+    //     let valorUnitario = parseInt(produto.split('R$')[1]);
+    let info = sobreVoce.split(';');
+
+    console.log(sobreVoce);
+    console.log(info);
+}
+
+const numerosSeparados = "10,20,30,40,50";
+const arrayNumeros = numerosSeparados.split(',');
+console.log(arrayNumeros);
